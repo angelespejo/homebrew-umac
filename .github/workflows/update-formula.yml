@@ -33,7 +33,6 @@ jobs:
           class Umac < Formula
             desc "Terminal utilities for macOS"
             homepage "https://github.com/angelespejo/umac"
-            version "${VERSION}"
             license "MIT"
             depends_on :macos
 

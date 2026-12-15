@@ -1,7 +1,6 @@
 class Umac < Formula
   desc "Terminal utilities for macOS"
   homepage "https://github.com/angelespejo/umac"
-  version "2.4.0"
   license "MIT"
   depends_on :macos
 
