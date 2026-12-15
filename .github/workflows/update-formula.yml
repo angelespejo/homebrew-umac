@@ -35,6 +35,7 @@ jobs:
             homepage "https://github.com/angelespejo/umac"
             version "${VERSION}"
             license "MIT"
+            depends_on :macos
 
             on_macos do
               on_arm do
@@ -47,8 +48,6 @@ jobs:
                 sha256 "${x64_sha}"
               end
             end
-
-            depends_on :macos
 
             def install
               binary = Hardware::CPU.arm? ? "umac-macos-arm64" : "umac-macos-x64"

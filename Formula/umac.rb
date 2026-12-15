@@ -3,6 +3,7 @@ class Umac < Formula
   homepage "https://github.com/angelespejo/umac"
   version "2.4.0"
   license "MIT"
+  depends_on :macos
 
   on_macos do
     on_arm do
@@ -15,8 +16,6 @@ class Umac < Formula
       sha256 "c83a84b2cbb37f1b9c9a7b920cdd7c7f984f32a9203b28e9d483aed2f350201f"
     end
   end
-
-  depends_on :macos
 
   def install
     binary = Hardware::CPU.arm? ? "umac-macos-arm64" : "umac-macos-x64"
