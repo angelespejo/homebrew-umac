@@ -38,12 +38,12 @@ jobs:
 
             on_macos do
               on_arm do
-                url "https://github.com/angelespejo/umac/releases/download/v#{version}/umac-macos-arm64.zip"
+                url "https://github.com/angelespejo/umac/releases/download/v${VERSION}/umac-macos-arm64.zip"
                 sha256 "${arm_sha}"
               end
 
               on_intel do
-                url "https://github.com/angelespejo/umac/releases/download/v#{version}/umac-macos-x64.zip"
+                url "https://github.com/angelespejo/umac/releases/download/v${VERSION}/umac-macos-x64.zip"
                 sha256 "${x64_sha}"
               end
             end
