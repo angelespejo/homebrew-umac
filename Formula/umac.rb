@@ -6,13 +6,13 @@ class Umac < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/angelespejo/umac/releases/download/v2.4.0/umac-macos-arm64.zip"
-      sha256 "a101eb880676e3e0c72556a5f9bc7a7e5278f64e2e4dc10109f4ebb53d53ceaf"
+      url "https://github.com/angelespejo/umac/releases/download/v3.2.0/umac-macos-arm64.zip"
+      sha256 "f3245ddd2f2b22595e8000ab2a141ef522671a62742aa532ac920a68d7fef565"
     end
 
     on_intel do
-      url "https://github.com/angelespejo/umac/releases/download/v2.4.0/umac-macos-x64.zip"
-      sha256 "c83a84b2cbb37f1b9c9a7b920cdd7c7f984f32a9203b28e9d483aed2f350201f"
+      url "https://github.com/angelespejo/umac/releases/download/v3.2.0/umac-macos-x64.zip"
+      sha256 "153e1255b4400b466bace9417975b5ec0ca2bb6979cfb24d5832917fee055601"
     end
   end
 
